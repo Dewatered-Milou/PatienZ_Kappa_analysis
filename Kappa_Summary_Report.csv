@@ -1,0 +1,10 @@
+﻿Pair,Scope,Kappa,N_Samples
+PatienZ vs ruyi,Global (All Cases),0.6735996478485748,20
+PatienZ vs ruyi,Global (AMI),0.5337384156938509,9
+PatienZ vs ruyi,Global (Influenza),0.777002257523352,11
+PatienZ vs YC,Global (All Cases),0.5896987521114918,21
+PatienZ vs YC,Global (AMI),0.4417353962233861,10
+PatienZ vs YC,Global (Influenza),0.7019853193029921,11
+ruyi vs YC,Global (All Cases),0.8748020861260477,21
+ruyi vs YC,Global (AMI),0.8381935367557578,9
+ruyi vs YC,Global (Influenza),0.8772662972239886,11

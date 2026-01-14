@@ -1,0 +1,16 @@
+﻿Pair,Category,Kappa,N_Items,N_Rating_Pairs
+PatienZ vs ruyi,Part 1: 現在病史,0.5045650427288,12,238
+PatienZ vs ruyi,Part 2: 過去病史,0.610352819984548,9,178
+PatienZ vs ruyi,Part 3: 溝通與關懷,0.5150329061309318,18,359
+PatienZ vs ruyi,Part 4: 診斷,0.6261099859791245,8,160
+PatienZ vs ruyi,Part 5: 處置,0.4573830932059416,7,137
+PatienZ vs YC,Part 1: 現在病史,0.5471772601658113,12,248
+PatienZ vs YC,Part 2: 過去病史,0.630064720967151,9,187
+PatienZ vs YC,Part 3: 溝通與關懷,0.350361427210817,18,377
+PatienZ vs YC,Part 4: 診斷,0.6437592867756314,8,168
+PatienZ vs YC,Part 5: 處置,0.28601062346548056,7,145
+ruyi vs YC,Part 1: 現在病史,0.6175670423630004,12,246
+ruyi vs YC,Part 2: 過去病史,0.7233474780174112,9,186
+ruyi vs YC,Part 3: 溝通與關懷,0.5494135645079041,18,376
+ruyi vs YC,Part 4: 診斷,0.96667823672336,8,168
+ruyi vs YC,Part 5: 處置,0.6559396716136527,7,146
